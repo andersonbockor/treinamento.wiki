@@ -24,3 +24,4 @@ https://brew.sh/index_pt-br
 
 brew install maven
 
+Check the version: mvn -version
