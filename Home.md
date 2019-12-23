@@ -19,3 +19,8 @@ Como configurar PATH (não foi feito - não funcionou): https://community.akamai
 Irá instalar o command line for xcode
 
 https://brew.sh/index_pt-br
+
+### Instalar Maven:
+
+brew install maven
+
