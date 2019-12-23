@@ -7,4 +7,4 @@ OpenJDK
 - https://jdk.java.net/
 Versão: 13
 
-https://solarianprogrammer.com/2018/09/28/installing-openjdk-macos/
+https://solarianprogrammer.com/2018/09/28/installing-openjdk-macos/ (link)
