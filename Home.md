@@ -17,4 +17,5 @@ Como configurar PATH (não foi feito - não funcionou): https://community.akamai
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 Irá instalar o command line for xcode
+
 https://brew.sh/index_pt-br
