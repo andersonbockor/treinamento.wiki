@@ -11,3 +11,8 @@ Versão: 13
 https://solarianprogrammer.com/2018/09/28/installing-openjdk-macos/ ([link](https://github.com/andersonbockor/treinamento/wiki/Install-JDK))
 
 Como configurar PATH (não foi feito - não funcionou): https://community.akamai.com/customers/s/article/Adding-JDK-Path-in-Mac-OS-X-Linux-or-Windows?language=en_US
+
+Instalar HomeBrew
+
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+https://brew.sh/index_pt-br
