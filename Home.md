@@ -56,6 +56,8 @@ Criar superuser:
 
 CREATE USER postgres SUPERUSER;
 
+\q para sair do pSql
+
 ### PgAdmin
 
 https://www.pgadmin.org/download/pgadmin-4-macos/
