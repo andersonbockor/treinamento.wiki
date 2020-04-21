@@ -29,3 +29,32 @@ Check the version: mvn -version
 ### Instalar Postman
 
 ### Instalar IntelliJ
+
+### Instalar o PostgreSQL
+
+http://groselhas.maurogeorge.com.br/instalando-o-postgresql-no-mac-os-com-o-homebrew.html#sthash.38P9BL4d.dpbs
+
+$ brew update
+$ brew install postgresql
+
+Iniciar e parar o PostgreSQL manualmente:
+
+Iniciar: $ pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log star
+Parar: $ pg_ctl -D /usr/local/var/postgres stop -s -m fast
+
+Entrar no pSql:
+
+$ psql postgres
+
+Criar base:
+
+$ createdb postgres
+
+Criar superuser:
+
+CREATE USER postgres SUPERUSER;
+
+### PgAdmin
+
+https://www.pgadmin.org/download/pgadmin-4-macos/
+Baixar e instalar: pgadmin4-4.20.dmg
