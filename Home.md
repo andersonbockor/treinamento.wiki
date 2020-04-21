@@ -35,6 +35,7 @@ Check the version: mvn -version
 http://groselhas.maurogeorge.com.br/instalando-o-postgresql-no-mac-os-com-o-homebrew.html#sthash.38P9BL4d.dpbs
 
 $ brew update
+
 $ brew install postgresql
 
 Iniciar e parar o PostgreSQL manualmente:
