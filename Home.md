@@ -58,8 +58,14 @@ CREATE USER postgres SUPERUSER;
 
 \q para sair do pSql
 
-### PgAdmin
+### PgAdmin (desinstalado) 
+
+Parece que estava startando um server e estava conflitando com o postgres instalado anteriormente.... de qq forma substituí pelo DBeaver.
 
 https://www.pgadmin.org/download/pgadmin-4-macos/
 
 Baixar e instalar: pgadmin4-4.20.dmg
+
+### DBeaver
+
+https://dbeaver.io/download/
