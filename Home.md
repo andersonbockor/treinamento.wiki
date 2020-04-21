@@ -40,6 +40,7 @@ $ brew install postgresql
 Iniciar e parar o PostgreSQL manualmente:
 
 Iniciar: $ pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log star
+
 Parar: $ pg_ctl -D /usr/local/var/postgres stop -s -m fast
 
 Entrar no pSql:
@@ -57,4 +58,5 @@ CREATE USER postgres SUPERUSER;
 ### PgAdmin
 
 https://www.pgadmin.org/download/pgadmin-4-macos/
+
 Baixar e instalar: pgadmin4-4.20.dmg
