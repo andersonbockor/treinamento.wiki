@@ -16,11 +16,11 @@ https://jdk.java.net/14/
 
 Download: macOS/x64 
 
- cd ~/Downloads
- tar xf openjdk-13_osx-x64_bin.tar.gz
- sudo mv jdk-13.jdk /Library/Java/JavaVirtualMachines/
- java -version
- javac -version
+* cd ~/Downloads
+*  tar xf openjdk-13_osx-x64_bin.tar.gz
+*  sudo mv jdk-13.jdk /Library/Java/JavaVirtualMachines/
+*  java -version
+*  javac -version
 
 Ao mover para JavaVirtualMachines já instala/atualiza
 
