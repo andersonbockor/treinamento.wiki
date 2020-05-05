@@ -10,6 +10,20 @@ Versão: 13
 
 https://solarianprogrammer.com/2018/09/28/installing-openjdk-macos/ ([link](https://github.com/andersonbockor/treinamento/wiki/Install-JDK))
 
+Atualizar para OpenJDK 14 (não estou usando Adopt)
+
+https://jdk.java.net/14/
+
+Download: macOS/x64 
+
+ cd ~/Downloads
+ tar xf openjdk-13_osx-x64_bin.tar.gz
+ sudo mv jdk-13.jdk /Library/Java/JavaVirtualMachines/
+ java -version
+ javac -version
+
+Ao mover para JavaVirtualMachines já instala/atualiza
+
 Como configurar PATH (não foi feito - não funcionou): https://community.akamai.com/customers/s/article/Adding-JDK-Path-in-Mac-OS-X-Linux-or-Windows?language=en_US
 
 ### Instalar HomeBrew
